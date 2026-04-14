@@ -42,6 +42,7 @@ Each developer updates their local environment:
 ```bash
 git checkout develop
 git pull origin develop
+---
 ## 3. Merge Completed Features
 
 All finished feature branches are merged into the develop branch via Pull Requests.
@@ -51,12 +52,16 @@ Each merge must:
 Be approved through code review
 Follow Jira naming conventions (EU-XX)
 Pass basic testing
+
+---
 ## 4. Resolve Merge Conflicts
 
 If conflicts occur, they must be resolved collaboratively before continuing.
 
 No feature is merged with unresolved conflicts.
 
+
+---
 ## 5. Full System Testing
 
 After merging, the system is tested end-to-end:
@@ -64,9 +69,13 @@ After merging, the system is tested end-to-end:
 Backend APIs are tested
 Frontend screens are tested
 API integration between frontend and backend is verified
+
+---
 ## 6. Bug Fixing (if needed)
 
 Any issues discovered are fixed immediately using bug branches and re-merged into develop.
+
+---
 
 ## 7. Team Sync
 
